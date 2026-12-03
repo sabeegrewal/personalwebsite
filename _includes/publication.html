@@ -14,7 +14,10 @@
   </p>
   {% if publication.journal or publication.venue %}
     <p class="publication-venue">
-      {% if publication.journal %}<em>{{ publication.journal | escape }}</em> ({{ publication.year }}){% if publication.venue %}, {% endif %}{% endif %}{{ publication.venue | escape }}
+      {% if publication.journal -%}
+        {% if publication.forthcoming %}To appear in {% endif %}<em>{{ publication.journal | escape }}</em>{% if publication.year %} ({{ publication.year }}){% endif %}{% if publication.venue %}, {% endif %}
+      {%- endif -%}
+      {{ publication.venue | escape }}{% if publication.presentation %} (<strong>{{ publication.presentation | escape }}</strong>){% endif %}
     </p>
   {% endif %}
   {% if publication.award %}

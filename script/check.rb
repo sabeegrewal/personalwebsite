@@ -30,8 +30,11 @@ publications.each_with_index do |publication, index|
   titles << title
 
   if publication.key?('journal')
-    unless publication['journal'].is_a?(String) && !publication['journal'].strip.empty? && publication['year'].is_a?(Integer)
-      errors << "#{label}: a journal needs a name and numeric year."
+    unless publication['journal'].is_a?(String) && !publication['journal'].strip.empty?
+      errors << "#{label}: a journal needs a name."
+    end
+    unless publication['year'].is_a?(Integer) || (publication['forthcoming'] == true && !publication.key?('year'))
+      errors << "#{label}: a journal needs a numeric year unless it is forthcoming."
     end
   end
 

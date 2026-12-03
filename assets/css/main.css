@@ -173,11 +173,13 @@ a:hover {
 }
 
 .publication-award,
+.publication-venue strong,
 .publication-coverage strong {
   color: var(--color-accent);
 }
 
 .publication-award strong,
+.publication-venue strong,
 .publication-coverage strong {
   font-weight: 700;
 }

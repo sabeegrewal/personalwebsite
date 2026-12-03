@@ -5,6 +5,7 @@
   - Jack Spilecki
   - Ewin Tang
   - John Wright
+  venue: QIP '27
   links:
   - label: arXiv
     url: https://arxiv.org/abs/2610.06781
@@ -24,6 +25,7 @@
   - Sabee Grewal
   - Saachi Mutreja
   - Kabir Tomer
+  venue: QIP '27
   links:
   - label: arXiv
     url: https://arxiv.org/abs/2610.06760
@@ -42,6 +44,8 @@
   authors:
   - Sabee Grewal
   - Dorian Rudolph
+  venue: QIP '27
+  presentation: short plenary
   links:
   - label: arXiv
     url: https://arxiv.org/abs/2609.13032
@@ -57,6 +61,7 @@
   - Yeongwoo Hwang
   - Anand Natarajan
   - Chinmay Nirkhe
+  venue: ITCS '27, QIP '27
   links:
   - label: arXiv
     url: https://arxiv.org/abs/2609.02865
@@ -67,6 +72,7 @@
   - Srinivasan Arunachalam
   - Sabee Grewal
   - John Wright
+  venue: QIP '27
   links:
   - label: arXiv
     url: https://arxiv.org/abs/2608.00265
@@ -78,7 +84,7 @@
   - William He
   - Aniruddha Sen
   - Mihir Singhal
-  venue: FOCS '26
+  venue: FOCS '26, QIP '27
   links:
   - label: arXiv
     url: https://arxiv.org/abs/2601.04444
@@ -87,7 +93,7 @@
   authors:
   - Sabee Grewal
   - Dorian Rudolph
-  venue: ICALP '26, TQC 2026
+  venue: ICALP '26, TQC '26
   links:
   - label: arXiv
     url: https://arxiv.org/abs/2510.06522
@@ -126,6 +132,8 @@
   - Brian Neyenhuis
   - David Hayes
   - Scott Aaronson
+  journal: Nature Physics
+  forthcoming: true
   coverage:
   - label: Popular Mechanics
     url: https://www.popularmechanics.com/science/a68068223/quantum-supremacy-breakthrough/
@@ -152,6 +160,8 @@
   - Giulio Gueltrini
   - Ryan O'Donnell
   - Marien Raat
+  journal: TheoretiCS
+  forthcoming: true
   links:
   - label: arXiv
     url: https://arxiv.org/abs/1609.05507
@@ -160,6 +170,7 @@
   authors:
   - Sabee Grewal
   - Vinayak M. Kumar
+  venue: ITCS '27
   links:
   - label: arXiv
     url: https://arxiv.org/abs/2408.16406

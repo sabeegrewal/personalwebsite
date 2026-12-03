@@ -142,7 +142,10 @@ name is rendered as plain text. Add or update their URL there once, and every
 publication uses it.
 
 `venue` is optional plain text. Journal papers can also have `journal` and a
-numeric `year`; `venue` can then name a conference appearance. Optional `award`
+numeric `year`; `venue` can then name a conference appearance. For a forthcoming
+journal paper, set `forthcoming: true` and omit the year until it is known.
+An optional `presentation` after the venue highlights a talk type such as
+`short plenary` in bold accent text. Optional `award`
 text displays with a trophy. Optional `coverage` uses the same `label`/`url`
 entries as `links`. Quote text containing a colon so it remains valid YAML.
 
